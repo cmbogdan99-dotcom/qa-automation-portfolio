@@ -113,6 +113,7 @@ Both reports are retained for 30 days and downloadable from each run.
 
 ## Roadmap
 
+- Xray (Jira) integration: mapping automated cases to Xray test cases and pushing CI run results into Jira for traceable test management.
 - Visual regression coverage (Playwright screenshot comparisons) on the live suites.
 - Load and performance testing with k6 against the restful-booker API.
 - Contract testing to pin the booking API's response schema over time.
